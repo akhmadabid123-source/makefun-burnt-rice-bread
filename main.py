@@ -8,9 +8,11 @@ so grains stay separate. Only pot, spoon, bowl, bread, fork.
 
 import os
 
+# Naming the layer left behind ("scorched") makes step 1 unambiguous:
+# the pale top rice is saved, the burnt bottom never leaves the pot.
 ENTRY = (
     "1) Off the heat, don't stir or scrape: spoon the pale top rice "
-    "into a warm clean bowl, leaving the bottom centimetre behind. "
+    "into a warm clean bowl, leaving the scorched bottom centimetre behind. "
     "2) Lay a slice of white bread on top, cover 10 minutes to drink "
     "the smoke, then discard it. 3) Fluff with a fork, never a spoon, "
     "and serve."
